@@ -1,9 +1,9 @@
 {
  "station": "PHS",
- "generated": 1796180968,
+ "generated": 1796182376,
  "base_time_utc": "2026-12-02T03:00:00Z",
  "base_time_local": "2026-12-02T10:00:00+07:00",
- "age_min": 9.5,
+ "age_min": 32.9,
  "stale_after_min": 40,
  "projection": "+proj=aeqd +lat_0=16.7765 +lon_0=100.2161 +units=m +ellps=WGS84",
  "extent_m": [
