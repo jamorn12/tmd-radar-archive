@@ -1,9 +1,9 @@
 {
  "station": "PHS",
- "generated": 1796403350,
+ "generated": 1796404738,
  "base_time_utc": "2026-12-04T16:45:00Z",
  "base_time_local": "2026-12-04T23:45:00+07:00",
- "age_min": 10.8,
+ "age_min": 34.0,
  "stale_after_min": 40,
  "projection": "+proj=aeqd +lat_0=16.7765 +lon_0=100.2161 +units=m +ellps=WGS84",
  "extent_m": [
@@ -160,11 +160,12 @@
   1.6
  ],
  "motion": {
-  "method": "pysteps.dense_lucaskanade",
-  "engine": "pysteps",
-  "confidence": "none",
-  "reason": "motion แทบเป็นศูนย์ทั้งภาพ",
-  "extrapolation": "pysteps.semilagrangian"
+  "method": "block-matching",
+  "engine": "light",
+  "confidence": "low",
+  "n_samples": 2,
+  "reason": "มีแค่ 2 คู่เฟรม ยังวัดความนิ่งของ motion ไม่ได้",
+  "extrapolation": "semilagrangian (light)"
  },
  "wet_threshold_dbz": 16.5,
  "wet_threshold_effective_dbz": 16.5,
@@ -209,7 +210,7 @@
    "kind": "nowcast",
    "offset_min": 15,
    "url": "f/1796403600.png",
-   "max_dbz": 15.8,
+   "max_dbz": 13.2,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -218,7 +219,7 @@
    "kind": "nowcast",
    "offset_min": 30,
    "url": "f/1796404500.png",
-   "max_dbz": 15.8,
+   "max_dbz": 10.7,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -227,7 +228,7 @@
    "kind": "nowcast",
    "offset_min": 45,
    "url": "f/1796405400.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -236,7 +237,7 @@
    "kind": "nowcast",
    "offset_min": 60,
    "url": "f/1796406300.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -245,7 +246,7 @@
    "kind": "nowcast",
    "offset_min": 75,
    "url": "f/1796407200.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -254,7 +255,7 @@
    "kind": "nowcast",
    "offset_min": 90,
    "url": "f/1796408100.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -263,7 +264,7 @@
    "kind": "nowcast",
    "offset_min": 105,
    "url": "f/1796409000.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
@@ -272,7 +273,7 @@
    "kind": "nowcast",
    "offset_min": 120,
    "url": "f/1796409900.png",
-   "max_dbz": 15.8,
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   }
