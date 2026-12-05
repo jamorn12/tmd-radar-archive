@@ -1,9 +1,9 @@
 {
  "station": "PHS",
- "generated": 1796427200,
- "base_time_utc": "2026-12-04T22:00:00Z",
- "base_time_local": "2026-12-05T05:00:00+07:00",
- "age_min": 93.3,
+ "generated": 1796455511,
+ "base_time_utc": "2026-12-05T07:15:00Z",
+ "base_time_local": "2026-12-05T14:15:00+07:00",
+ "age_min": 10.2,
  "stale_after_min": 40,
  "projection": "+proj=aeqd +lat_0=16.7765 +lon_0=100.2161 +units=m +ellps=WGS84",
  "extent_m": [
@@ -162,7 +162,6 @@
  "motion": {
   "method": "block-matching",
   "engine": "light",
-  "gap_min": 30,
   "confidence": "low",
   "n_samples": 1,
   "reason": "มีแค่ 1 คู่เฟรม ยังวัดความนิ่งของ motion ไม่ได้",
@@ -175,94 +174,110 @@
  },
  "frames": [
   {
-   "t": 1796419800,
+   "t": 1796452200,
+   "kind": "past",
+   "offset_min": -45,
+   "url": "f/1796452200.png",
+   "max_dbz": 0.0,
+   "wet_pct": 0.0
+  },
+  {
+   "t": 1796453100,
    "kind": "past",
    "offset_min": -30,
-   "url": "f/1796419800.png",
-   "max_dbz": 16.8,
-   "wet_pct": 0.011
+   "url": "f/1796453100.png",
+   "max_dbz": 0.0,
+   "wet_pct": 0.0
   },
   {
-   "t": 1796421600,
+   "t": 1796454000,
+   "kind": "past",
+   "offset_min": -15,
+   "url": "f/1796454000.png",
+   "max_dbz": 0.0,
+   "wet_pct": 0.0
+  },
+  {
+   "t": 1796454900,
    "kind": "present",
    "offset_min": 0,
-   "url": "f/1796421600.png",
-   "max_dbz": 18.1,
-   "wet_pct": 0.002
+   "url": "f/1796454900.png",
+   "max_dbz": 15.1,
+   "wet_pct": 0.0
   },
   {
-   "t": 1796422500,
+   "t": 1796455800,
    "kind": "nowcast",
    "offset_min": 15,
-   "url": "f/1796422500.png",
-   "max_dbz": 16.6,
-   "wet_pct": 0.002,
+   "url": "f/1796455800.png",
+   "max_dbz": 15.1,
+   "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796423400,
+   "t": 1796456700,
    "kind": "nowcast",
    "offset_min": 30,
-   "url": "f/1796423400.png",
-   "max_dbz": 15.2,
+   "url": "f/1796456700.png",
+   "max_dbz": 15.1,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796424300,
+   "t": 1796457600,
    "kind": "nowcast",
    "offset_min": 45,
-   "url": "f/1796424300.png",
-   "max_dbz": 9.6,
+   "url": "f/1796457600.png",
+   "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796425200,
+   "t": 1796458500,
    "kind": "nowcast",
    "offset_min": 60,
-   "url": "f/1796425200.png",
+   "url": "f/1796458500.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796426100,
+   "t": 1796459400,
    "kind": "nowcast",
    "offset_min": 75,
-   "url": "f/1796426100.png",
+   "url": "f/1796459400.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796427000,
+   "t": 1796460300,
    "kind": "nowcast",
    "offset_min": 90,
-   "url": "f/1796427000.png",
+   "url": "f/1796460300.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796427900,
+   "t": 1796461200,
    "kind": "nowcast",
    "offset_min": 105,
-   "url": "f/1796427900.png",
+   "url": "f/1796461200.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   },
   {
-   "t": 1796428800,
+   "t": 1796462100,
    "kind": "nowcast",
    "offset_min": 120,
-   "url": "f/1796428800.png",
+   "url": "f/1796462100.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
   }
  ],
  "source": "Thai Meteorological Department (TMD)",
- "stale": true
+ "stale": false
 }
