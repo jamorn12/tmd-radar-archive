@@ -1,9 +1,9 @@
 {
  "station": "PHS",
- "generated": 1797125090,
- "base_time_utc": "2026-12-13T01:15:00Z",
- "base_time_local": "2026-12-13T08:15:00+07:00",
- "age_min": 9.8,
+ "generated": 1797126001,
+ "base_time_utc": "2026-12-13T01:30:00Z",
+ "base_time_local": "2026-12-13T08:30:00+07:00",
+ "age_min": 10.0,
  "stale_after_min": 40,
  "projection": "+proj=aeqd +lat_0=16.7765 +lon_0=100.2161 +units=m +ellps=WGS84",
  "extent_m": [
@@ -174,17 +174,9 @@
  },
  "frames": [
   {
-   "t": 1797121800,
-   "kind": "past",
-   "offset_min": -45,
-   "url": "f/1797121800.png",
-   "max_dbz": 0.0,
-   "wet_pct": 0.0
-  },
-  {
    "t": 1797122700,
    "kind": "past",
-   "offset_min": -30,
+   "offset_min": -45,
    "url": "f/1797122700.png",
    "max_dbz": 15.4,
    "wet_pct": 0.0
@@ -192,32 +184,31 @@
   {
    "t": 1797123600,
    "kind": "past",
-   "offset_min": -15,
+   "offset_min": -30,
    "url": "f/1797123600.png",
    "max_dbz": 8.8,
    "wet_pct": 0.0
   },
   {
    "t": 1797124500,
-   "kind": "present",
-   "offset_min": 0,
+   "kind": "past",
+   "offset_min": -15,
    "url": "f/1797124500.png",
    "max_dbz": 8.8,
    "wet_pct": 0.0
   },
   {
    "t": 1797125400,
-   "kind": "nowcast",
-   "offset_min": 15,
+   "kind": "present",
+   "offset_min": 0,
    "url": "f/1797125400.png",
    "max_dbz": 0.0,
-   "wet_pct": 0.0,
-   "method": "extrapolation"
+   "wet_pct": 0.0
   },
   {
    "t": 1797126300,
    "kind": "nowcast",
-   "offset_min": 30,
+   "offset_min": 15,
    "url": "f/1797126300.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -226,7 +217,7 @@
   {
    "t": 1797127200,
    "kind": "nowcast",
-   "offset_min": 45,
+   "offset_min": 30,
    "url": "f/1797127200.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -235,7 +226,7 @@
   {
    "t": 1797128100,
    "kind": "nowcast",
-   "offset_min": 60,
+   "offset_min": 45,
    "url": "f/1797128100.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -244,7 +235,7 @@
   {
    "t": 1797129000,
    "kind": "nowcast",
-   "offset_min": 75,
+   "offset_min": 60,
    "url": "f/1797129000.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -253,7 +244,7 @@
   {
    "t": 1797129900,
    "kind": "nowcast",
-   "offset_min": 90,
+   "offset_min": 75,
    "url": "f/1797129900.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -262,7 +253,7 @@
   {
    "t": 1797130800,
    "kind": "nowcast",
-   "offset_min": 105,
+   "offset_min": 90,
    "url": "f/1797130800.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
@@ -271,8 +262,17 @@
   {
    "t": 1797131700,
    "kind": "nowcast",
-   "offset_min": 120,
+   "offset_min": 105,
    "url": "f/1797131700.png",
+   "max_dbz": 0.0,
+   "wet_pct": 0.0,
+   "method": "extrapolation"
+  },
+  {
+   "t": 1797132600,
+   "kind": "nowcast",
+   "offset_min": 120,
+   "url": "f/1797132600.png",
    "max_dbz": 0.0,
    "wet_pct": 0.0,
    "method": "extrapolation"
